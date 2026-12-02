@@ -9,6 +9,7 @@ from elfinasi.elfin import EPD_PAD
     tol=10,
     remove_text=True,
     extensions=['png'],
+    style='classic'
 )
 def test_pad_plot():
     time_range = ('2020-09-02T14:20', '2020-09-02T14:25')
@@ -42,6 +43,7 @@ def test_pad_plot():
     tol=10,
     remove_text=True,
     extensions=['png'],
+    style='classic'
 )
 def test_pad_plot_min_counts():
     time_range = ('2020-09-02T14:20', '2020-09-02T14:25')
@@ -75,6 +77,7 @@ def test_pad_plot_min_counts():
     tol=10,
     remove_text=True,
     extensions=['png'],
+    style='classic'
 )
 def test_pad_count_plot():
     plot_flux = False
